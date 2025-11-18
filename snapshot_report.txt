@@ -1,0 +1,4 @@
+before count 10000 after count 10000
+unique before 10000 unique after 10000
+common keys (duplicates across restore): 10000
+avg_hamming 127.66

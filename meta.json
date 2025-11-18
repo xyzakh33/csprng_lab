@@ -1,0 +1,10 @@
+{
+    "count": 10000,
+    "bytes": 32,
+    "os": "Linux",
+    "machine": "x86_64",
+    "timestamp": "2025-11-17T06:04:32.796897Z",
+    "method": "secrets.token_bytes",
+    "outfile_raw": "/home/myssakhaaa/csprng_lab/results/keys_raw.bin",
+    "outfile_hex": "/home/myssakhaaa/csprng_lab/results/keys_hex.csv"
+}
